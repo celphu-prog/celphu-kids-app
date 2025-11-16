@@ -1,0 +1,10 @@
+[build]
+  # No necesitamos un comando de construcción porque usamos importmap.
+  command = ""
+  # El directorio que contiene los archivos a publicar es la raíz.
+  publish = "."
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
